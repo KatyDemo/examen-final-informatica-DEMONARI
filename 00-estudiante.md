@@ -1,6 +1,6 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
-- **Tecnicatura:** (Higiene y Seguridad / Comercio Exterior / Marketing Digital / Seguros / Administración de Empresas)
-- **Cohorte / turno:**
-- **Fecha:**
+- **Apellido y nombre:** DEMONARI, Katerin Yudith
+- **Tecnicatura:** Higiene y Seguridad
+- **Cohorte / turno:** 2026 / Intensivo
+- **Fecha:** 19/12/2026
